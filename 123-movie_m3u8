@@ -1,15 +1,28 @@
 #EXTM3U
+
 #EXTINF:-1 tvg-name="Appleseed (2004) คนจักรกลสงคราม ล้างพันธุ์อนาคต" tvg-logo="https://191movie.com/wp-content/uploads/2026/12/poster-117-300x450.webp" group-title="หนังใหม่2026;" tvg-year="2004" tvg-language="พากย์ไทย",
 https://ezycdn.stream/playlist-u58iik85-SD.m3u8
 
+#EXTINF:-1 tvg-name="Slam Dunk: The Movie 2 (1994) สแลมดังก์ เดอะ มูฟวี่ 2" tvg-logo="https://191movie.com/wp-content/uploads/2026/12/poster-116-300x450.webp" group-title="หนังใหม่2026" tvg-year="1994" tvg-language="พากย์ไทย",
+https://ezycdn.stream/playlist-ms559nhb-master.m3u8
 
+#EXTINF:-1 tvg-name="The Limit (2022)" tvg-logo="https://191movie.com/wp-content/uploads/2026/12/poster-115-300x429.webp" group-title="หนังใหม่2026" tvg-year="2022" tvg-language="ซับไทย",
+https://ezycdn.stream/playlist-8k7ferk5-SD.m3u8
 
+#EXTINF:-1 tvg-name="Brothers (2009) เจ็บเกินธรรมดา" tvg-logo="https://191movie.com/wp-content/uploads/2026/12/poster-114-300x400.webp" group-title="หนังใหม่2026" tvg-year="2026" tvg-language="พากย์ไทย",
+https://ezycdn.stream/playlist-k3mq7ina-FHD.m3u8
 
+#EXTINF:-1 tvg-name="My Love Story with Yamada-kun at Lv999 (2025) รักสุดฟินเลเวล 999 กับยามาดะคุง" tvg-logo="https://191movie.com/wp-content/uploads/2026/12/poster-113-300x450.webp" group-title="หนังใหม่2026" tvg-year="2025" tvg-language="พากย์ไทย",
+https://ezycdn.stream/playlist-955ravqq-FHD.m3u8
 
+#EXTINF:-1 tvg-name="Crazy Shaolin Disciples (1985) น้องเล็กจอมทะเล้น" tvg-logo="https://191movie.com/wp-content/uploads/2026/12/poster-112-300x450.webp" group-title="หนังใหม่2026;ดูละครสั้น" tvg-year="1985" tvg-language="พากย์ไทย",
+https://ezycdn.stream/playlist-9569e7rv-FHD.m3u8
 
+#EXTINF:-1 tvg-name="Stoker (2013) อำมหิต พิศวาสร้อน" tvg-logo="https://191movie.com/wp-content/uploads/2026/12/poster-111-300x450.webp" group-title="หนังใหม่2026" tvg-year="2026" tvg-language="พากย์ไทย",
+https://ezycdn.stream/playlist-956pr2p2-FHD.m3u8
 
-
-
+#EXTINF:-1 tvg-name="The Awakening Master (2021) ยิปมัน เจ้ากังฟูสู้ยิบตา ปรมาจารย์ตื่นแล้ว" tvg-logo="https://191movie.com/wp-content/uploads/2026/12/poster-110-300x422.webp" group-title="หนังใหม่2026" tvg-year="2026" tvg-language="พากย์ไทย",
+https://ezycdn.stream/playlist-8rs03loc-FHD.m3u8
 #EXTINF:-1 tvg-name="ปราบพยศสามอสูรขาโหด (2026)" tvg-logo="https://www.123-hdr.com/wp-content/uploads/2026/12/ปราบพยศสามอสูรขาโหด-2026.jpg" group-title="หนังใหม่2026;ดูละครสั้น"tvg-year="2026" tvg-language="พากย์ไทย",
 https://main.24playerhd.com/m3u8/dd657d9a933192ba2359d26c/dd657d9a933192ba2359d26c438.m3u8
 
