@@ -1,6 +1,37 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="เงินพิสดาร พลังไร้เทียมทาน (2026)" tvg-logo="https://www.123-hdr.com/wp-content/uploads/2026/12/เงินพิสดาร-พลังไร้เทียมทาน-DramaBox-300x450.jpg" group-title="หนังใหม่2026;ดูละครสั้น" tvg-year="2026" tvg-language="ซับไทย",
 https://main.24playerhd.com/m3u8/8c7baf9678c63d18caa7f23e/8c7baf9678c63d18caa7f23e438.m3u8
+#EXTINF:-1 tvg-name="ทายาทอัจฉริยะ เกิดมาเพื่อชัยชนะ (2026)" tvg-logo="https://www.123-hdr.com/wp-content/uploads/2026/12/ทายาทอัจฉริยะ-เกิดมาเพื่อชัยชนะพากย์เสียง-DramaWave-300x450.jpg" group-title="หนังใหม่2026;ดูละครสั้น" tvg-year="2026" tvg-language="พากย์ไทย",
+https://main.24playerhd.com/newplaylist/5b93da017f314a37e281539d/5b93da017f314a37e281539d438.m3u8
+
+#EXTINF:-1 tvg-name="แต่งตามสัญญา รักด้วยโชคชะตา (2026)" tvg-logo="https://www.123-hdr.com/wp-content/uploads/2026/12/ข้าไม่อยากยุ่ง-เรื่องในวังพากย์เสียง-DramaWave-300x450.jpg" group-title="หนังใหม่2026;ดูละครสั้น" tvg-year="2026" tvg-language="พากย์ไทย",
+https://main.24playerhd.com/newplaylist/648f3c36d4bd0d0b04b53fea/648f3c36d4bd0d0b04b53fea438.m3u8
+
+#EXTINF:-1 tvg-name="ข้าไม่อยากยุ่ง เรื่องในวัง (2026)" tvg-logo="https://www.123-hdr.com/wp-content/uploads/2026/12/ข้าไม่อยากยุ่ง-เรื่องในวังพากย์เสียง-DramaWave-300x450.jpg" group-title="หนังใหม่2026;ดูละครสั้น" tvg-year="2026" tvg-language="พากย์ไทย",
+https://main.24playerhd.com/newplaylist/3abbb3f4030f40df66c0c016/3abbb3f4030f40df66c0c016438.m3u8
+
+#EXTINF:-1 tvg-name="Avengers Doomsday (2026) อเวนเจอร์ส ดูมส์เดย์" tvg-logo="https://www.123-hdr.com/wp-content/uploads/2026/12/Avengers-Doomsday-2026-อเวนเจอร์ส-ดูมส์เดย์-300x450.png" group-title="หนังใหม่2026" tvg-year="2026" tvg-language="พากย์ไทย",
+https://main.24playerhd.com/newplaylist/4c1fa3222d9e51ec9905ba50/4c1fa3222d9e51ec9905ba50438.m3u8
+
+#EXTINF:-1 tvg-name="Blue (2026)" tvg-logo="https://www.123-hdr.com/wp-content/uploads/2026/11/Blue-2026-300x450.png" group-title="หนังใหม่2026" tvg-year="2026" tvg-language="ซับไทย",
+https://main.24playerhd.com/newplaylist/5c845fa27d84381a2d8a434b/5c845fa27d84381a2d8a434b.m3u8
+
+#EXTINF:-1 tvg-name="The Good Lawyer (2026) ทนายดีแตก" tvg-logo="https://www.123-hdr.com/wp-content/uploads/2026/11/The-Good-Lawyer-2026-ทนายดีแตก-300x450.png" group-title="หนังใหม่2026" tvg-year="2026" tvg-language="พากย์ไทย",
+https://main.24playerhd.com/newplaylist/1c8305dab0cf42e02f91e4ad/1c8305dab0cf42e02f91e4ad438.m3u8
+
+
+#EXTINF:-1 tvg-name="Dead Howling (2026)" tvg-logo="https://www.123-hdr.com/wp-content/uploads/2026/11/Dead-Howling-2026-300x450.png" group-title="หนังใหม่2026" tvg-year="2026" tvg-language="ซับไทย",
+https://main.24playerhd.com/newplaylist/9a95862a7afc35e0c4576d20/9a95862a7afc35e0c4576d20.m3u8
+
+#EXTINF:-1 tvg-name="The Mongoose (2026)" tvg-logo="https://www.123-hdr.com/wp-content/uploads/2026/09/The-Mongoose-2026-300x450.png" group-title="หนังใหม่2026" tvg-year="2026" tvg-language="พากย์ไทย",
+https://main.24playerhd.com/newplaylist/3d99240e2e38e977eaa4675b/3d99240e2e38e977eaa4675b.m3u8
+
+#EXTINF:-1 tvg-name="Mandaadi (2026) เจ้าสมุทร ศึกเรือเดือด" tvg-logo="https://www.123-hdr.com/wp-content/uploads/2026/12/Mandaadi-2026-เจ้าสมุทร-ศึกเรือเดือด-300x450.png" group-title="หนังใหม่2026" tvg-year="2026" tvg-language="ซับไทย",
+https://main.24playerhd.com/newplaylist/ce3ee6242f5987fd5f4292ee/ce3ee6242f5987fd5f4292ee.m3u8
+
+#EXTINF:-1 tvg-name="Whalefall (2026)" tvg-logo="https://www.123-hdr.com/wp-content/uploads/2026/12/Whalefall-2026-300x450.png" group-title="หนังใหม่2026" tvg-year="2026" tvg-language="พากย์ไทย",
+https://main.24playerhd.com/newplaylist/0fbf98f8daa80313e9d0d0d5/0fbf98f8daa80313e9d0d0d5438.m3u8
+
 
 #EXTINF:-1 tvg-name="จูบแรก 33 ครั้ง 2026 " tvg-logo="https://www.5g-hd.com/wp-content/uploads/2026/10/จูบแรก-33-ครั้ง.jpg" group-title="หนังใหม่2026;ดูละครสั้น" tvg-year="2026" tvg-language="พากย์ไทย",
 https://main.24playerhd.com/m3u8/a515ab02a84c0375f24c5cb9/a515ab02a84c0375f24c5cb9438.m3u8
